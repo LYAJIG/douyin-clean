@@ -29,3 +29,7 @@ Codex（OpenAI AI）协助完成扩展迁移、设置面板与存储通信、悬
 ## 3.x 参考
 
 工具栏弹窗、分组和单项设置参考 insin 的 [Control Panel for Twitter](https://github.com/insin/control-panel-for-twitter)。Codex 协助实现抖音页面的独立规则、设置状态和本地验证。
+
+## 3.3.1
+
+扩展图标由 OpenAI 图像生成工具制作，用于本项目。设置面板的分组图标沿用 3.3.0。
